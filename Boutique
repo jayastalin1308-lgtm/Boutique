@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Boutique Shop</title>
+</head>
+<body>
+  <h1>Welcome to My Boutique!</h1>
+  <p>Trendy clothes for you 😄</p>
+  <a href="                       
+
+  <section id="products">
+    <h2>Our Products</h2>
+    <ul>
+      <li>Dresses</li>
+      <li>Accessories</li>
+      <li>Footwear</li>
+    </ul>
+  </section>
+</body>
+</html>
